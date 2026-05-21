@@ -1,0 +1,30 @@
+ion-card {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+ion-img {
+  height: 250px;
+  object-fit: contain;
+  padding: 20px;
+}
+
+ion-card-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+ion-card-content p {
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: var(--ion-color-success);
+  font-weight: bold;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
